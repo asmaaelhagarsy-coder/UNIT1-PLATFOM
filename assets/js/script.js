@@ -1,0 +1,1 @@
+document.querySelectorAll('.tab').forEach((tab,i)=>{tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');document.querySelectorAll('.sections section').forEach((sec,j)=>sec.classList.toggle('active',j===i));});});
